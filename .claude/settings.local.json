@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(gh --version)",
+      "Bash(git --version)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}
